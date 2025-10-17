@@ -164,6 +164,21 @@ nav ul li a:hover {
   transform: scale(1.05);
 }
 
+/* ====== USTAWIENIE STRUKTURY STRONY ====== */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== GŁÓWNA TREŚĆ ====== */
+main {
+  flex: 1; /* wypycha stopkę na dół */
+}
+
 /* ====== STOPKA ====== */
 footer {
   background-color: #000;
@@ -171,11 +186,35 @@ footer {
   text-align: center;
   padding: 20px 0;
   font-size: 14px;
+  margin-top: auto; /* utrzymuje stopkę na dole */
+}
+         /* usuwa margines */
+
+/* ====== STRONA AKTUALNOŚCI ====== */
+.about {
+  max-width: 800px;
+  margin: 0 auto;       /* wyśrodkowanie */
+  text-align: center;
+  padding: 40px 20px 0; /* mały odstęp od góry */
+}
+
+.about h2 {
+  margin-top: 30px;     /* bardzo blisko góry */
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.about p {
+  margin-top: 50px;     /* mały odstęp pod nagłówkiem */
+  color: #ccc;
+  line-height: 1.6;
 }
 ul {
-  list-style: none;      /* usuwa kropki */
-  padding: 0;            /* usuwa odstęp z lewej strony */
-  margin: 0;             /* usuwa margines */
+  list-style: none; /* usuwa kropki */
+  padding: 0;
+  margin: 0;
 }
+
 
 
